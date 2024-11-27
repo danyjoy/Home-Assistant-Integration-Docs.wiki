@@ -13,3 +13,4 @@ We'll get into the integration right away!!
 Prerequisites:
 * Portronics Smart Plug 16A (Splug)
 * **Smart Life** ([android](https://play.google.com/store/apps/details?id=com.tuya.smartlife) | [iOS](https://apps.apple.com/us/app/smart-life-smart-living/id1115101477)) app
+* Home Assistant instance
